@@ -967,3 +967,11 @@ h1 em, h2 em {
         gap: 18px;
     }
 }
+
+
+/* Fiore Di Maria catalogue additions */
+.catalog-message{grid-column:1/-1;color:var(--muted);font-size:13px;padding:35px 0}
+.catalog-note{text-align:center;color:var(--muted);font-size:10px;margin:35px 0 0}
+.image-placeholder{height:100%;display:grid;place-items:center;background:linear-gradient(145deg,#eee7dc,#d8cbb8);color:#8e806d;font:italic 30px var(--font-title)}
+.product-overlay{text-decoration:none}
+@media(max-width:700px){.product-overlay{opacity:1;padding:10px}.product-overlay span{font-size:8px;padding:10px}}
